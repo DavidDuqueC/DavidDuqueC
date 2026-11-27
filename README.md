@@ -14,25 +14,23 @@
 
 ### Stack & Lab
 
-**Sistemas & Redes**
-![Linux](https://shields.io)
-![Ubuntu](https://shields.io)
-![Docker](https://shields.io)
-![Bash](https://shields.io)
-![Git](https://shields.io)
+<div align="center">
+  <img src="https://skillicons.dev" />
+</div>
 
-**Móvil, IoT & Desarrollo**
-![Android](https://shields.io)
-![Termux](https://shields.io)
-![Python](https://shields.io)
-![C++](https://shields.io)
-![MQTT](https://shields.io)
+<br/>
+
+<div align="center">
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+</div>
 
 ---
 
 ### Telemetría de GitHub
 
 <div align="center">
-  <img height="165em" src="https://vercel.app"/>
-  <img height="165em" src="https://vercel.app"/>
+  <img height="165" src="https://vercel.app" />
+  <img height="165" src="https://vercel.app" />
 </div>
