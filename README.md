@@ -1,16 +1,38 @@
-## Hi there 👋
+<div align="center">
+  <img src="https://vercel.app" width="100%" />
+</div>
 
-<!--
-**DavidDuqueC/DavidDuqueC** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```bash
+\$ whoami
+> Estudiante de Administración de Sistemas Informáticos | Entusiasta del IoT & Entornos Móviles
 
-Here are some ideas to get you started:
+\$ cat /etc/perfil.conf
+> Enfoque: Infraestructura, Redes, Automatización y Dispositivos Móviles / Tablets
+> Estado: Administrando sistemas Linux, entornos Termux y ecosistemas conectados
+> Intereses: Linux, Redes de Datos, Termux, Android & Seguridad
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Stack & Lab
+
+**Sistemas & Redes**
+![Linux](https://shields.io)
+![Ubuntu](https://shields.io)
+![Docker](https://shields.io)
+![Bash](https://shields.io)
+![Git](https://shields.io)
+
+**Móvil, IoT & Desarrollo**
+![Android](https://shields.io)
+![Termux](https://shields.io)
+![Python](https://shields.io)
+![C++](https://shields.io)
+![MQTT](https://shields.io)
+
+---
+
+### Telemetría de GitHub
+
+<div align="center">
+  <img height="165em" src="https://vercel.app"/>
+  <img height="165em" src="https://vercel.app"/>
+</div>
