@@ -1,36 +1,23 @@
-<div align="center">
-  <img src="https://vercel.app" width="100%" />
-</div>
+### DavidDuqueC
 
-```bash
-\$ whoami
-> Estudiante de Administración de Sistemas Informáticos | Entusiasta del IoT & Entornos Móviles
+```ansi
+ [1;32m[root@sysadmin ~]$ [0m whoami
+ [0;37mEstudiante de Administración de Sistemas Informáticos | Entusiasta del IoT & Entornos Móviles [0m
 
-\$ cat /etc/perfil.conf
-> Enfoque: Infraestructura, Redes, Automatización y Dispositivos Móviles / Tablets
-> Estado: Administrando sistemas Linux, entornos Termux y ecosistemas conectados
-> Intereses: Linux, Redes de Datos, Termux, Android & Seguridad
+ [1;32m[root@sysadmin ~]$ [0m cat /etc/perfil.conf
+ [0;36mEnfoque   : [0m Infraestructura, Redes, Automatización y Dispositivos Móviles / Tablets
+ [0;36mEstado    : [0m Administrando sistemas Linux, entornos Termux y ecosistemas conectados
+ [0;36mIntereses : [0m Linux, Redes de Datos, Termux, Android, IoT & Seguridad
 ```
 
-### Stack & Lab
+#### Stack & Lab
 
-<div align="center">
-  <img src="https://skillicons.dev" />
-</div>
+```diff
++ Sistemas & Redes : Linux | Ubuntu | Docker | Bash | Git | Redes de Datos
+! Móvil & IoT      : Termux | Celulares & Tablets (Android) | MQTT
+# Desarrollo       : Python | C++ | Shell
+```
 
-<br/>
-
-<div align="center">
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</div>
-
----
-
-### Telemetría de GitHub
-
-<div align="center">
-  <img height="165" src="https://vercel.app" />
-  <img height="165" src="https://vercel.app" />
-</div>
+```text
+[ SYS: ONLINE | NODE: DavidDuqueC@github | ARCH: Linux / ARM64 (Termux) ]
+```
